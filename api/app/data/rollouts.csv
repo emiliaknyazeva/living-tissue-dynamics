@@ -1,0 +1,46 @@
+model,seed,window_start,cells,ade_px,fde_px
+No noise,11,26,4,43.420,81.897
+Gaussian 0.03,11,26,4,39.283,74.938
+Gaussian 0.10,11,26,4,29.430,55.911
+Empirical residual,11,26,4,15.203,26.738
+Tracking-like,11,26,4,32.615,63.335
+No noise,22,26,4,50.478,99.658
+Gaussian 0.03,22,26,4,50.928,100.330
+Gaussian 0.10,22,26,4,37.709,73.634
+Empirical residual,22,26,4,14.196,24.446
+Tracking-like,22,26,4,37.852,74.337
+No noise,33,26,4,45.436,86.604
+Gaussian 0.03,33,26,4,41.597,81.313
+Gaussian 0.10,33,26,4,31.918,61.915
+Empirical residual,33,26,4,14.991,26.552
+Tracking-like,33,26,4,17.781,32.314
+No noise,11,75,4,36.662,61.970
+Gaussian 0.03,11,75,4,38.551,65.651
+Gaussian 0.10,11,75,4,28.283,45.125
+Empirical residual,11,75,4,20.889,30.282
+Tracking-like,11,75,4,31.170,50.969
+No noise,22,75,4,48.179,85.421
+Gaussian 0.03,22,75,4,48.832,86.329
+Gaussian 0.10,22,75,4,35.827,60.780
+Empirical residual,22,75,4,19.700,27.719
+Tracking-like,22,75,4,36.758,62.934
+No noise,33,75,4,41.046,72.193
+Gaussian 0.03,33,75,4,43.671,76.399
+Gaussian 0.10,33,75,4,32.669,54.773
+Empirical residual,33,75,4,18.716,24.255
+Tracking-like,33,75,4,19.938,28.900
+No noise,11,99,3,32.122,64.284
+Gaussian 0.03,11,99,3,33.092,62.497
+Gaussian 0.10,11,99,3,22.146,40.659
+Empirical residual,11,99,3,18.635,34.704
+Tracking-like,11,99,3,24.850,47.526
+No noise,22,99,3,42.181,83.440
+Gaussian 0.03,22,99,3,43.069,84.579
+Gaussian 0.10,22,99,3,29.796,57.454
+Empirical residual,22,99,3,18.067,33.414
+Tracking-like,22,99,3,30.147,57.816
+No noise,33,99,3,37.212,70.382
+Gaussian 0.03,33,99,3,36.992,69.890
+Gaussian 0.10,33,99,3,26.403,48.698
+Empirical residual,33,99,3,16.611,31.161
+Tracking-like,33,99,3,18.413,34.818
